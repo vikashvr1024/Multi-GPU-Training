@@ -1,0 +1,6 @@
+{
+  "master_ip": "192.168.xx.xx",
+  "worker_ip": "192.168.xx.xx",
+  "port": 29500,
+  "ssh_user": "windows_user_name_here"
+}
